@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">I am Mia, a Software engineering student with a strong passion for exploring the intersection of code, creativity, and technology.</p>
+<p align="left">I am <a href="https://meniarallouchi.github.io/portfolio">Meniar</a>, a Software engineering student with a strong passion for exploring the intersection of code, creativity, and technology.</p>
 
 ###
 
